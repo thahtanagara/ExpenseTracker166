@@ -1,0 +1,11 @@
+<resources>
+    <string-array name="expense_categories">
+        <item>Makan</item>
+        <item>Transportasi</item>
+        <item>Belanja</item>
+        <item>Hiburan</item>
+        <item>Kesehatan</item>
+        <item>Pendidikan</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>

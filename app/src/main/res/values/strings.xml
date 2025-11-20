@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="edit_expense">Edit Pengeluaran</string>
+    <string name="add_expense">Tambah Pengeluaran</string>
+    <string name="update">Update</string>
+    <string name="save">Simpan</string>
+    <string name="all_fields_required">Semua kolom wajib diisi</string>
+    <string name="invalid_amount">Masukkan jumlah yang valid</string>
+    <string name="date_format">%1$s-%2$s-%3$d</string>
+
+    <!-- String yang hilang -->
+    <string name="amount">Jumlah</string>
+    <string name="description">Deskripsi</string>
+    <string name="date">Tanggal</string>
+</resources>
